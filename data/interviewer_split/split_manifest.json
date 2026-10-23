@@ -1,0 +1,23 @@
+{
+  "source_csv": "../interviewer_data/data3.csv",
+  "split_method": "full",
+  "split_seed": 42,
+  "counts": {
+    "train": 39,
+    "val": 39,
+    "test": 39
+  },
+  "item_fields": [
+    "id",
+    "candidate",
+    "age",
+    "sex",
+    "jd",
+    "context",
+    "question",
+    "answers",
+    "ground_truth",
+    "task_type",
+    "split"
+  ]
+}

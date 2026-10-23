@@ -1,0 +1,33 @@
+{
+  "step": 20,
+  "epoch": 7,
+  "step_in_epoch": 1,
+  "timing": {
+    "rollout_s": 40.2,
+    "reflect_s": 38.8
+  },
+  "tokens": {},
+  "rollout_hard": 0.346154,
+  "rollout_soft": 0.346154,
+  "rollout_n": 13,
+  "accumulation_batches": [
+    {
+      "batch_idx": 0,
+      "batch_seed": 7044,
+      "n_envs": 13,
+      "hard": 0.34615384615384615,
+      "soft": 0.34615384615384615,
+      "n_failure_patches": 0,
+      "n_success_patches": 0
+    }
+  ],
+  "n_patches": 0,
+  "n_failure_patches": 0,
+  "n_success_patches": 0,
+  "action": "skip_no_patches",
+  "current_score": 0.41538461538461535,
+  "best_score": 0.41538461538461535,
+  "best_step": 18,
+  "skill_len": 4141,
+  "wall_time_s": 79.0
+}
